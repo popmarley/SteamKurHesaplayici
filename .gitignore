@@ -1,0 +1,17 @@
+node_modules/
+dist/
+src-tauri/target/
+.DS_Store
+*.log
+*.tmp
+*.bak
+tauri-dev.log
+tauri-dev.err.log
+
+# Local editor files
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
